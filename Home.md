@@ -26,20 +26,19 @@ Yaffle is free this season for the season, although normally an entry fee of £1
 
 The cash pool is usually split between the top 3 finishers on the Leaderboard at the end of the season. It depends on how many players we have but usually the prize fund is split as follows:
 
-1st: 65% of the prize fund
-2nd: 25% of the prize fund
-3rd: 10% of the prize fund
+* 1st: 65% of the prize fund
+* 2nd: 25% of the prize fund
+* 3rd: 10% of the prize fund
 
 There are other non-cash prizes available as well, all with strange football-related names such as :
-The Roy Race Award for Total Football Management: AKA - Manager of the Year
-The Mike Basset Memorial Plaque for Total Football Mismanagement: AKA - Worst manager of the Year
-The Diana Ross Trophy for Services to Football ignorance: AKA - The Wooden Spoon
-The Ferguson/MacGregor Clock for Best Team Effort Near a Golf Course: Best Team golf prize won at the annual end of season 
-Yaffle Prizegiving/Golf Day
+* The Roy Race Award for Total Football Management: AKA - Manager of the Year
+* The Mike Basset Memorial Plaque for Total Football Mismanagement: AKA - Worst manager of the Year
+* The Diana Ross Trophy for Services to Football ignorance: AKA - The Wooden Spoon
+* The Ferguson/MacGregor Clock for Best Team Effort Near a Golf Course: Best Team golf prize won at the annual end of season Yaffle Prizegiving/Golf Day
 
 ## What do I do if I want to join
 
-Currently it is not possible to self-register with Yaffle, so you must first indicate you want to play before the season deadline. You can do this by Email Text Facebook etc. You will then receive your user ID and PIN which you can use to access your Yaffle Profile. You can enter your teams up until the Season deadline . After that deadline you can still access your profile but you cannot edit your teams.
+Yaffle is kept deliberately small, so it is not possible to self-register, so you must first indicate you want to play before the season deadline. You can do this by Email Text Facebook etc. You will then receive your user ID and PIN which you can use to access your Yaffle Profile. You can enter your teams up until the Season deadline . After that deadline you can still access your profile but you cannot edit your teams.
 
 ## What if I don't like my Teams
 Everyone makes dodgy choices now and again, and you may end up being lumbered with a team that showed great promise at the start of the season that turn out to be a bunch of turkeys. Don't worry though. Yaffle provides several opportunities throughout the season to substitute teams for new teams. You will be allowed to substitute one team at the end of each month between October and March. However there are conditions to each substitution.
